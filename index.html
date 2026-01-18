@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ebookify AI - Document to Professional Ebook</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Merriweather:wght@300;400;700&family=Lora:ital,wght@0,400;0,700;1,400&family=Roboto:wght@300;400;700&family=Open+Sans:wght@300;400;700&family=JetBrains+Mono:wght@300;400;700&family=Space+Mono&family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&family=EB+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=Libre+Baskerville:ital,wght@0,400;1,400&family=Crimson+Text:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        @page { size: auto; margin: 20mm; }
+        
+        /* Dynamic Font Classes */
+        .font-playfair { font-family: 'Playfair Display', serif; }
+        .font-merriweather { font-family: 'Merriweather', serif; }
+        .font-lora { font-family: 'Lora', serif; }
+        .font-inter { font-family: 'Inter', sans-serif; }
+        .font-roboto { font-family: 'Roboto', sans-serif; }
+        .font-opensans { font-family: 'Open Sans', sans-serif; }
+        .font-jetbrains { font-family: 'JetBrains Mono', monospace; }
+        .font-spacemono { font-family: 'Space Mono', monospace; }
+        
+        /* New Fonts */
+        .font-stix { font-family: 'STIX Two Text', serif; }
+        .font-ebgaramond { font-family: 'EB Garamond', serif; }
+        .font-cormorant { font-family: 'Cormorant Garamond', serif; }
+        .font-librebaskerville { font-family: 'Libre Baskerville', serif; }
+        .font-crimson { font-family: 'Crimson Text', serif; }
+        .font-montserrat { font-family: 'Montserrat', sans-serif; }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.37.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "mammoth": "https://esm.sh/mammoth@1.6.0",
+    "docx": "https://esm.sh/docx@8.5.0"
+  }
+}
+</script>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen">
+    <div id="root"></div>
+</body>
+</html>
